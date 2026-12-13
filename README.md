@@ -20,7 +20,7 @@
 
 
 
-2. List of conditional operators programming exercises
+3. List of conditional operators programming exercises
 2.1. Write a Java program to find maximum between two numbers using conditional operator.
 2.2. Write a Java program to find maximum between three numbers using conditional operator.
 2.3. Write a Java program to check whether a number is even or odd using conditional operator.
@@ -28,7 +28,7 @@
 2.5. Write a Java program to check whether character is an alphabet or not using conditional operator.
 
 
-3. List of if...else programming exercises
+4. List of if...else programming exercises
 3.1. Write a Java program to find maximum between two numbers.
 3.2. Write a Java program to find maximum between three numbers.
 3.3. Write a Java program to check whether a number is negative, positive or zero.
@@ -67,7 +67,7 @@
 
 
 
-4. List of switch case programming exercises
+5. List of switch case programming exercises
 4.1. Write a Java program to print day of week name using switch case.
 4.2. Write a Java program print total number of days in a month using switch case.
 4.3. Write a Java program to check whether an alphabet is vowel or consonant using switch case.
@@ -79,7 +79,7 @@
 
 
 
-5. List of loop programming exercises
+6. List of loop programming exercises
 5.1. Write a Java program to print all natural numbers from 1 to n. – using while loop
 5.2. Write a Java program to print all natural numbers in reverse (from n to 1). – using while loop
 5.3. Write a Java program to print all alphabets from a to z. – using while loop
@@ -131,7 +131,7 @@
  
  
  
-6. List of function and recursion programming exercises
+7. List of function and recursion programming exercises
 6.1. Write a Java program to find cube of any number using function.
 6.2. Write a Java program to find diameter, circumference and area of circle using functions.
 6.3. Write a Java program to find maximum and minimum between two numbers using functions.
@@ -162,7 +162,7 @@
 
 
 
-7. List of array and matrix programming exercises
+8. List of array and matrix programming exercises
 7.1. Write a Java program to read and print elements of array. – using recursion.
 7.2. Write a Java program to print all negative elements in an array.
 7.3. Write a Java program to find sum of all array elements. – using recursion.
