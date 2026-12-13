@@ -1,0 +1,55 @@
+1.1. Write a Java program to perform input/output of all basic data types.
+
+import java.util.*;
+
+public class datatypeIO
+    {
+        public static void main (String[] args)
+        {
+            Scanner inp = new Scanner(System.in);
+
+            //Integer
+            System.out.printf("Enter an integer value:");
+            int a=inp.nextInt();
+
+            //Float
+            System.out.printf("Enter a float value:");
+            float b=inp.nextFloat();
+
+            //Double
+            System.out.printf("Enter a double value:");
+            double c=inp.nextDouble();
+
+            //Long
+            System.out.printf("Enter a long value:");
+            long d=inp.nextLong();
+
+            //Short
+            System.out.printf("Enter a short value:");
+            short e=inp.nextShort();
+
+            //Byte
+            System.out.printf("Enter an byte value:");
+            byte f=inp.nextByte();
+
+            //Character
+            System.out.printf("Enter an character value:");
+            char g=inp.next().charAt(0);
+
+            //Boolean
+            System.out.printf("Enter an boolean value:");
+            boolean c=inp.nextBoolean();
+
+            // Output
+            System.out.printf("Integer: %d%n", a);
+            System.out.printf("Float: %f%n", b);
+            System.out.printf("Double: %f%n", c);
+            System.out.printf("Long: %d%n", d);
+            System.out.printf("Short: %d%n", e);
+            System.out.printf("Byte: %d%n", f);
+            System.out.printf("Character: %c%n", g);
+            System.out.printf("Boolean: %b%n", h);
+
+        sc.close();
+        }
+    }
