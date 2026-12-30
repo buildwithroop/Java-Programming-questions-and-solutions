@@ -50,6 +50,6 @@ public class datatypeIO
             System.out.printf("Character: %c%n", g);
             System.out.printf("Boolean: %b%n", h);
 
-        sc.close();
+        inp.close();
         }
     }
