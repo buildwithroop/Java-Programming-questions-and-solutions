@@ -1,0 +1,31 @@
+1.3. Write a Java program to enter two numbers and perform all arithmetic operations.
+
+
+import java.util.*;
+
+public class Mathoperations
+    {
+        public static void main (String[] args)
+        {
+            Scanner inp = new Scanner(System.in);
+            System.out.printf("Enter the first number:");
+            int a=inp.nextInt();
+            
+            System.out.printf("Enter the second number:");
+            int b=inp.nextInt();
+
+            float div=a/b;
+            int multi=a*b;
+            int sum=a+b;
+            int diff=a-b;
+            int mod=a%b;
+
+            System.out.printf("The Sum of two numbers is %d\n",sum);
+            System.out.printf("The Difference of two numbers is %d\n",diff);
+            System.out.printf("The Product of two numbers is %d\n",multi);
+            System.out.printf("The Quotient of two numbers is %f\n",div);
+            System.out.printf("The Modulus of two numbers is %d\n",mod);
+        
+            inp.close();
+        }
+    }
