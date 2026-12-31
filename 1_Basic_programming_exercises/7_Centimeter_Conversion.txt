@@ -1,0 +1,22 @@
+1.7. Write a Java program to enter length in centimeter and convert it into meter and kilometer.
+
+
+import java.util.*;
+
+public class Centiconv
+    {
+        public static void main (String[] args)
+        {
+            Scanner inp = new Scanner(System.in);
+            System.out.printf("Enter the length in cm: ");
+            float centi=inp.nextFloat();
+            float meter=centi/100;
+            float kilo=meter/1000;
+
+            System.out.printf("The length in centimeter is %f\n",centi);
+            System.out.printf("The length in meter is %f\n",meter);
+            System.out.printf("The length in kilometer is %f\n",kilo);
+
+            inp.close();
+        }
+    }
