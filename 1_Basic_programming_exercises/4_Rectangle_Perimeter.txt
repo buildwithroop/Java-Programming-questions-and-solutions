@@ -1,0 +1,22 @@
+1.4. Write a Java program to enter length and breadth of a rectangle and find its perimeter.
+
+
+import java.util.*;
+
+public class Rectperim
+    {
+        public static void main (String[] args)
+        {
+            Scanner inp=new Scanner (System.in);
+            System.out.printf("Enter the length of the rectangle:");
+            int length=inp.nextInt();
+            System.out.printf("Enter the breadth of the rectangle");
+            int breadth=inp.nextInt();
+
+            int perimeter=2*(length+breadth);
+
+            System.out.printf("The perimeter of the rectangle is %d",perimeter);
+
+            inp.close();
+        }
+    }
