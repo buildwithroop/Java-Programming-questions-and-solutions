@@ -1,0 +1,25 @@
+1.10. Write a Java program to convert days into years, weeks and days.
+
+
+
+import java.util.*;
+
+public class Daysweeksyears
+    {
+        public static void main (String[] args)
+        {
+            Scanner inp=new Scanner(System.in);
+            System.out.printf("Enter the number of days: ");
+            int days=inp.nextInt();
+
+            int years=days/365; //ignoring leap year
+            int weeks=(days%365)/7;
+            days = days-((years*365)+(weeks*7)); 
+
+            System.out.printf("Days:%d\n",days);
+            System.out.printf("Weeks:%d\n",weeks);
+            System.out.printf("Years:%d\n",years);
+
+            inp.close();
+        }
+    }
