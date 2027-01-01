@@ -1,0 +1,19 @@
+1.8. Write a Java program to enter temperature in Celsius and convert it into Fahrenheit.
+
+
+import java.util.*;
+
+public class CelsiustoFarenheit
+    {
+        public static void main (String[] args)
+        {
+            Scanner inp = new Scanner(System.in);
+            System.out.printf("Enter the temperature in Celsius: ");
+            float cel=inp.nextFloat();
+
+            float far=9*(cel/5)+32;
+            System.out.printf("The temperature in Farenheit is %f",far);
+
+            inp.close();
+        }
+    }
